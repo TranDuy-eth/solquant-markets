@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="sq-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D131F"/>
+      <stop offset="100%" stop-color="#06090F"/>
+    </linearGradient>
+    <linearGradient id="sq-accent" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#84CC16"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#sq-bg)"/>
+  <rect x="3" y="3" width="122" height="122" rx="25" stroke="url(#sq-accent)" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="30" y="56" width="12" height="36" rx="3" fill="#06B6D4"/>
+  <line x1="36" y1="42" x2="36" y2="100" stroke="#06B6D4" stroke-width="4" stroke-linecap="round"/>
+  <rect x="58" y="36" width="12" height="44" rx="3" fill="#84CC16"/>
+  <line x1="64" y1="24" x2="64" y2="92" stroke="#84CC16" stroke-width="4" stroke-linecap="round"/>
+  <rect x="86" y="46" width="12" height="34" rx="3" fill="#06B6D4"/>
+  <line x1="92" y1="30" x2="92" y2="96" stroke="#06B6D4" stroke-width="4" stroke-linecap="round"/>
+</svg>
