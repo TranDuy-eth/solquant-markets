@@ -1,5 +1,9 @@
 # SolQuant — Solana DEX Strategy Backtester, CLMM LP & RWA Risk Terminal
 
+[![CI](https://github.com/TranDuy-eth/solquant-markets/actions/workflows/ci.yml/badge.svg)](https://github.com/TranDuy-eth/solquant-markets/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**For judges:** [Judge guide (`JUDGES.md`)](JUDGES.md) · [Live app](https://solquant-markets.vercel.app)
+
 > **Built for "Long Tail: A CoinGecko API Hackathon on Solana" (Track 3: Trading & Financial Markets)**
 
 Numbers must be right and risk must be visible. **SolQuant** equips Solana traders, liquidity providers, and DAO treasuries with transparent, fee-and-slippage-explicit strategy backtesting, exact concentrated liquidity Impermanent Loss modeling, and Crypto + Tokenized RWA correlation stress-testing powered by the **CoinGecko API**.

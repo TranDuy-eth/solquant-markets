@@ -1,6 +1,7 @@
 {
   "name": "solquant-markets",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "SolQuant — Solana DEX Strategy Backtester, CLMM LP Impermanent Loss Planner & Crypto/RWA Risk Terminal powered by CoinGecko API & Solana RPC.",
   "scripts": {
